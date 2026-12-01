@@ -2,16 +2,6 @@
 
 Coursework for PUSL3123 AI & Machine Learning: CIFAR-10 image classification experiments with MLP and CNN models, covering regularisation and model size, built with PyTorch.
 
-> ⚠️ University coursework. Do not copy, share or reuse this code. All rights reserved.
-
-## Group members
-| Name | Main responsibility |
-|------|---------------------|
-| jayandisemini | Exercise 1 – MLP classifier |
-| pramod926 | Exercise 2 – CNN vs MLP |
-| BinuuuSam | Exercise 3 – Regularisation |
-| hkdskavikeshawa | Exercise 4 – Width and depth |
-
 ## Assessment 1 – Prerequisites & Libraries
 
 ### System requirements

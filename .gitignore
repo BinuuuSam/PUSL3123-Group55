@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Windows / Mac junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# CIFAR-10 dataset (downloaded automatically by the notebooks, about 170 MB)
+data/
+
+# Saved PyTorch models (can be very large)
+*.pt
+*.pth
+
+# Word report (keep it off the public repo)
+*.docx
+~$*.docx

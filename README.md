@@ -2,16 +2,6 @@
 
 Facial expression recognition experiments for the PUSL3123 module, covering four exercises.
 
-> ⚠️ Private university coursework. Do not copy, share or reuse this code. All rights reserved.
-
-## Group members
-| Name | Student ID | Main responsibility |
-|------|-----------|---------------------|
-| Name 1 | ID | Exercise 1 |
-| Name 2 | ID | Exercise 2 |
-| Name 3 | ID | Exercise 3 |
-| Name 4 | ID | Exercise 4 |
-
 ## Folder structure
 ```
 Notebooks/   Jupyter notebooks, one per exercise
